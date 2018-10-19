@@ -3,4 +3,4 @@ Atlanta Daily Deals (https://atl.deals) is a general repository for all things f
 
 - The site is built on Jekyll, hosted on GitHub pages and maintained through Siteleaf. Special thanks for [Rellax](https://github.com/dixonandmoe/rellax) by Dixon & Moe.
 - The type is set in Proto Grotesk, Founders Grotesk, Atlas Grotesk and System Fonts — Yes, 4+ typefaces.
-- The site was designed and built by me, [Matthew Pence](https://ohiosveryown.co)
+- The site was designed and built by me, [Matthew Pence](http://ohiosveryown.co)
